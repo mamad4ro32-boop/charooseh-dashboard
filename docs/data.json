@@ -1,26 +1,26 @@
 {
-  "lastAttempt": "2026-11-29T09:03:31.048430+00:00",
+  "lastAttempt": "2026-11-29T17:01:17.128598+00:00",
   "usdt": {
     "value": 299950.0,
     "source": "نوبیتکس؛ آخرین معامله",
     "sourceUrl": "https://nobitex.ir/",
-    "fetchedAt": "2026-11-29T09:03:31.604535+00:00",
+    "fetchedAt": "2026-11-29T17:01:18.236341+00:00",
     "error": null
   },
   "btc": {
-    "value": 58714.371094,
+    "value": 60034.738281,
     "source": "Gold API",
     "sourceUrl": "https://gold-api.com/",
-    "sourceTime": "2026-11-29T09:03:28Z",
-    "fetchedAt": "2026-11-29T09:03:31.890537+00:00",
+    "sourceTime": "2026-11-29T17:00:58Z",
+    "fetchedAt": "2026-11-29T17:01:18.479400+00:00",
     "error": null
   },
   "xau": {
-    "value": 3650.0,
+    "value": 3668.5,
     "source": "Gold API",
     "sourceUrl": "https://gold-api.com/",
-    "sourceTime": "2026-11-29T09:03:27Z",
-    "fetchedAt": "2026-11-29T09:03:32.161162+00:00",
+    "sourceTime": "2026-11-29T17:00:58Z",
+    "fetchedAt": "2026-11-29T17:01:18.590137+00:00",
     "error": null
   },
   "football": {
@@ -29382,14 +29382,14 @@
     "sourceUrl": "https://www.api-football.com/",
     "fetchedAt": "2026-11-08T16:50:20.502584+00:00",
     "error": "دریافت فوتبال ناموفق بود؛ دسترسی فصل جاری در پلن رایگان، سهمیه و اتصال را بررسی کنید.",
-    "lastAttempt": "2026-11-29T09:03:33.433549+00:00"
+    "lastAttempt": "2026-11-29T17:01:20.240699+00:00"
   },
   "gold18": {
-    "value": 26681000.0,
+    "value": 26606200.0,
     "unit": "toman/gram",
     "source": "شبکه اطلاع‌رسانی طلا، سکه و ارز (TGJU)",
     "sourceUrl": "https://www.tgju.org/profile/geram18",
-    "fetchedAt": "2026-11-29T09:03:33.165690+00:00",
+    "fetchedAt": "2026-11-29T17:01:19.985436+00:00",
     "error": null
   }
 }
